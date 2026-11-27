@@ -1,0 +1,22 @@
+{
+  "wheel_id": 983,
+  "structure": "umbrella",
+  "slug": "goldcoastgaragedoorrepairs-116",
+  "project": "garage-door-repairs-gold-coast-questions-to-ask-077a1edd797850e",
+  "parent_t1_ref": "goldcoastgaragedoorrepairs-157",
+  "node_role": "feeder",
+  "money_target": "goldcoastgaragedoorrepairs.com.au",
+  "primary_kw": "garage door repairs gold coast questions to ask",
+  "intended_url": "http://garage-door-repairs-gold-coast-questions-to-ask-077a1edd797850e.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "b53bacec04124974",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/garage-door-repairs-gold-coast-cost-guide-55baf37948229cfba2784/",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
